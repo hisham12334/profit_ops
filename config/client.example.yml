@@ -1,0 +1,32 @@
+brand:
+  name: ""
+  store_url: ""
+  category: ""
+  voice: ""
+
+accounts:
+  shopify_store: ""
+  razorpay_account: ""
+  meta_business_account: ""
+  meta_ad_account: ""
+
+approval_rules:
+  max_daily_ad_spend_inr: 0
+  max_total_test_budget_inr: 0
+  max_discount_percent_without_approval: 0
+  require_approval_for_price_changes: true
+  require_approval_for_discount_changes: true
+  require_approval_for_budget_increases: true
+  require_approval_for_policy_changes: true
+
+financial_defaults:
+  payment_gateway_fee_percent: 0
+  expected_return_rate_percent: 0
+  target_profit_per_order_inr: 0
+
+brand_constraints:
+  forbidden_claims: []
+  required_claim_disclaimers: []
+  preferred_offer_types: []
+  excluded_audiences: []
+

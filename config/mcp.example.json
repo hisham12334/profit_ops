@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "shopify-mystore": {
+      "command": "node",
+      "args": [
+        "C:/absolute/path/to/Profit-Ops-System/profit-ops-main/mcp-servers/shopify-mcp-server/build/index.js"
+      ],
+      "env": {
+        "SHOPIFY_STORE_DOMAIN": "yourstore.myshopify.com",
+        "SHOPIFY_ACCESS_TOKEN": "shpat_your_token",
+        "SHOPIFY_TOOL_ALLOWLIST": "listProducts,getProduct,createProduct,updateProduct,listOrders,getOrder,listCustomers,getCustomer,getInventoryLevels,adjustInventory,listCollections,listLocations,getShopInfo,getSalesReport,getProductAnalytics,getInventoryReport,getConversionReport,getAbandonmentReport"
+      }
+    },
+    "shopify-friendstore": {
+      "command": "node",
+      "args": [
+        "C:/absolute/path/to/Profit-Ops-System/profit-ops-main/mcp-servers/shopify-mcp-server/build/index.js"
+      ],
+      "env": {
+        "SHOPIFY_STORE_DOMAIN": "friendstore.myshopify.com",
+        "SHOPIFY_ACCESS_TOKEN": "shpat_friend_token",
+        "SHOPIFY_TOOL_ALLOWLIST": "listProducts,getProduct,createProduct,updateProduct,listOrders,getOrder,listCustomers,getCustomer,getInventoryLevels,adjustInventory,listCollections,listLocations,getShopInfo,getSalesReport,getProductAnalytics,getInventoryReport,getConversionReport,getAbandonmentReport"
+      }
+    }
+  }
+}

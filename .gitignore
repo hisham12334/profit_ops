@@ -1,0 +1,7 @@
+.env
+config/client.yml
+config/mcp.json
+node_modules/
+.DS_Store
+reports/*.tmp
+output/*.tmp

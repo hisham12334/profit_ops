@@ -1,0 +1,23 @@
+# Session
+
+- Session ID:
+- Date:
+- Owner request:
+- Mode:
+- Required MCPs:
+- Inputs collected:
+- Approvals received:
+- Actions taken:
+- Outputs:
+- Metrics:
+- Audit trace:
+  - Owner intent:
+  - Mode/agent used:
+  - Files/context loaded:
+  - MCP data used:
+  - Rules/playbooks applied:
+  - Assumptions:
+  - Approval gates:
+  - Risk level:
+- Risks:
+- Next actions:
